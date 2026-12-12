@@ -24,6 +24,8 @@ Previously, I received my M.S. degree from the [Institute of Computing Technolog
 [CV](images/Person/gmjcv.pdf) / [Google Scholar](https://scholar.google.com/citations?user=PMuXXWQAAAAJ&hl=en) / [GitHub](https://github.com/GasaiYU) / [Email](mailto:gaomingju19@mails.ucas.ac.cn)
 
 # News.
+- *2026.12*: **ABot-World-0.5** is released on [arXiv](https://arxiv.org/abs/2612.05986).
+- *2026.11*: **FantasyEvo** is released on [arXiv](https://arxiv.org/abs/2611.37090).
 - *2026.11*: **RoboUniverse-10K** is released on [arXiv](https://arxiv.org/abs/2611.31002).
 - *2026.10*: **World Models’ Last Exam in Physics** is released on [arXiv](https://arxiv.org/abs/2610.08791).
 - *2026.08*: **AdvFD** is released on [arXiv](https://arxiv.org/abs/2608.11205).
@@ -33,9 +35,32 @@ Previously, I received my M.S. degree from the [Institute of Computing Technolog
 - *2024.07*: Two papers accepted to **ECCV 2024**, and one paper accepted as a **MICCAI 2024 Spotlight**.
 
 # Experience
+- *2026.10 - Now*, Research Intern, <img src='images/Logo/amap.png' alt="Amap logo" style="height: 1.2em; vertical-align: middle; border-radius: 4px;"> [Amap](https://www.amap.com/), Alibaba Group. World models for physical intelligence.
 - *2025.07 - 2026.09*, Research Intern, <img src='images/Logo/kling.png' alt="Kling AI logo" style="height: 1.2em; vertical-align: middle; border-radius: 4px;"> [Kling AI Research](https://klingai.com/). Image generation foundation model.
 
 # Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/Paper/abot-world.png' alt="ABot-World-0.5 overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**[ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://arxiv.org/abs/2612.05986)**
+
+Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, Chiyu Wang, Yunpeng Zhang, Xue Zheng, Wenlin Liu, Yuhong Zhang, Yun Wang, Junfeng Ni, **Mingju Gao**, Hongyu Pan, Yilun Chen, Zhongxu Sun, Yandan Yang, Mingchao Sun, Yu Liu, Yongchang Zhang, Zhicheng Liu, Tingbing Xu, Jiacheng Sui, Junnan Lai, Nianfei Fan, Shufeng Liu, Yuan Liu, Fei Lu, Mu Xu, Ning Guo.
+
+arXiv 2026.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/Paper/fantasyevo.png' alt="FantasyEvo overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**[FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation](https://arxiv.org/abs/2611.37090)**
+
+**Mingju Gao**, Zhaoxu Sun, Fan Jiang, Ziyu Zhu, Mengchao Wang, Chiyu Wang, Qiuyu Ding, Mu Xu, Hao Tang.
+
+arXiv 2026.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/Paper/robouniverse.png' alt="RoboUniverse-10K overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
