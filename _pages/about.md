@@ -35,7 +35,7 @@ Previously, I received my M.S. degree from the [Institute of Computing Technolog
 - *2024.07*: Two papers accepted to **ECCV 2024**, and one paper accepted as a **MICCAI 2024 Spotlight**.
 
 # Experience
-- *2026.10 - Now*, Research Intern, <img src='images/Logo/amap.png' alt="Amap logo" style="height: 1.2em; vertical-align: middle; border-radius: 4px;"> [Amap](https://www.amap.com/), Alibaba Group. World models for physical intelligence.
+- *Currently*, Research Intern, <img src='images/Logo/amap.png' alt="Amap logo" style="height: 1.2em; vertical-align: middle; border-radius: 4px;"> [Amap](https://www.amap.com/), Alibaba Group. World models for physical intelligence.
 - *2025.07 - 2026.09*, Research Intern, <img src='images/Logo/kling.png' alt="Kling AI logo" style="height: 1.2em; vertical-align: middle; border-radius: 4px;"> [Kling AI Research](https://klingai.com/). Image generation foundation model.
 
 # Publications 
