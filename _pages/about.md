@@ -24,6 +24,7 @@ Previously, I received my M.S. degree from the [Institute of Computing Technolog
 [CV](images/Person/gmjcv.pdf) / [Google Scholar](https://scholar.google.com/citations?user=PMuXXWQAAAAJ&hl=en) / [GitHub](https://github.com/GasaiYU) / [Email](mailto:gaomingju19@mails.ucas.ac.cn)
 
 # News.
+- *2026.12*: One paper (**AdvFD**) accepted to **ICLR 2027**.
 - *2026.12*: **ABot-World-0.5** is released on [arXiv](https://arxiv.org/abs/2612.05986).
 - *2026.11*: **FantasyEvo** is released on [arXiv](https://arxiv.org/abs/2611.37090).
 - *2026.11*: **RoboUniverse-10K** is released on [arXiv](https://arxiv.org/abs/2611.31002).
@@ -88,14 +89,14 @@ arXiv 2026. (*Equal contribution; †Project lead; ‡Corresponding author*)
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/Paper/advfd.png' alt="AdvFD" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/Paper/advfd.png' alt="AdvFD" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[AdvFD: Boosting Visual Generation via Adversarial Fréchet Distance Loss](https://gasaiyu.github.io/AdvFD-page/)**
 
 **Mingju Gao**, Jingkai Zhou, Kun Gai, Changqian Yu, Hao Tang.
 
-arXiv 2026.
+ICLR 2027.
 </div>
 </div>
 
